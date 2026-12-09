@@ -1,0 +1,12 @@
+# Python 3.14.7 x64, separate from the preserved Python 3.12 baseline.
+numpy==2.4.4
+cupy-cuda12x==14.2.0
+argon2-cffi==23.1.0
+argon2-cffi-bindings==26.1.0
+cffi==2.1.1
+pycparser==3.12
+cuda-pathfinder==1.8.4
+nvidia-cuda-runtime-cu12==12.9.79
+nvidia-cuda-nvrtc-cu12==12.9.86
+cmake==3.31.6
+ninja==1.11.1.4

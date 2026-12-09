@@ -1,0 +1,5 @@
+numpy==2.2.6
+cupy-cuda11x==13.6.0
+argon2-cffi==23.1.0
+cmake==3.31.6
+ninja==1.11.1.4
